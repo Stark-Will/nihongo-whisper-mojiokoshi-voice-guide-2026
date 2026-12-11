@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>ブラウザ無料 Whisper 文字起こし・AI音声合成 実践ガイド (2026)</title>
+  <meta name="description" content="インストール不要のブラウザ文字起こし（Whisper Web）、日本語・中国語音声合成（Qwen3 TTS・Seed Audio・Fine Voice）とオープンソース音声ツールを組み合わせた CC BY 4.0 実践ハンドブック。">
+  <style>
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Noto Sans CJK SC', Roboto, sans-serif; max-width: 860px; margin: 36px auto; padding: 0 22px; line-height: 1.7; color: #1a202c; }
+h1 { font-size: 26px; border-bottom: 2px solid #4f46e5; padding-bottom: 10px; }
+h2 { font-size: 19px; margin-top: 26px; color: #312e81; }
+.lead { font-size: 15px; color: #334155; background: #eef2ff; padding: 14px 16px; border-left: 4px solid #4f46e5; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+th, td { border: 1px solid #cbd5e1; padding: 9px 11px; text-align: left; vertical-align: top; }
+th { background: #eef2ff; font-weight: 600; }
+a { color: #4338ca; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.footer { margin-top: 32px; font-size: 13px; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 12px; }
+</style>
+</head>
+<body>
+
+<h1>ブラウザ無料 Whisper 文字起こし・多言語AI音声合成 実践ガイド（2026年版）</h1>
+<p class="lead">ソフトのインストールやローカルGPU環境なしで、日本語・中国語・英語の会議文字起こし、字幕作成、ナレーション音声制作を効率化するための <strong>CC BY 4.0</strong> オープンガイドです。</p>
+
+<h2>1. ブラウザ完結ツール &amp; オープンソース比較表</h2>
+<table>
+  <thead><tr><th>用途</th><th>無料ブラウザツール（日本語 / 中文）</th><th>ローカル併用ツール</th></tr></thead>
+  <tbody>
+    <tr><td>日本語 Whisper 無料文字起こし</td><td><a href="https://whisperweb.art/ja">Whisper Web 日本語文字起こし</a>（<a href="https://whisperweb.art/zh">简体中文</a> · <a href="https://whisperweb.art/zh-tw">繁體中文</a>）</td><td><a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a></td></tr>
+    <tr><td>日本語ナレーション・ボイスクローン</td><td><a href="https://seed-audio.com/ja">Seed Audio 日本語版</a> · <a href="https://fishvoices.com/ja/ai-voice-generator/verity">Fish Voice Verity 日本語</a></td><td><a href="https://www.audacityteam.org/">Audacity</a></td></tr>
+    <tr><td>97ms 超低遅延・中国語方言対応 TTS</td><td><a href="https://qwen3tts.com/zh">Qwen3 TTS 中文在线体验</a></td><td>PyTorch / ONNX Runtime</td></tr>
+    <tr><td>登録不要のオンライン音声読み上げ</td><td><a href="https://finevoice.org/zh">Fine Voice 免费在线配音</a></td><td><a href="https://ffmpeg.org/">FFmpeg</a></td></tr>
+  </tbody>
+</table>
+
+<h2>2. 会議録・動画字幕の実務ワークフロー</h2>
+<ol>
+  <li><strong>音声抽出とノイズ軽減：</strong>長時間の会議動画は <a href="https://ffmpeg.org/">FFmpeg</a> でモノラル 16kHz WAV に変換すると認識精度が向上します。</li>
+  <li><strong>ブラウザで高速文字起こし：</strong><a href="https://whisperweb.art/ja">Whisper Web 日本語ページ</a>（台湾・香港向けは <a href="https://whisperweb.art/zh-tw">繁體中文版</a>）に音声を投入し、テキストとタイムコード付き字幕を生成します。</li>
+  <li><strong>多言語ナレーション制作：</strong>動画の日本語吹き替えには <a href="https://seed-audio.com/ja">Seed Audio</a>、中国語および方言のテストには <a href="https://qwen3tts.com/zh">Qwen3 TTS</a> を活用し、<a href="https://www.audacityteam.org/">Audacity</a> で音量（-16 LUFS）を整えます。</li>
+</ol>
+<p class="footer">CC BY 4.0 ライセンス · 日本語・中国語クリエイターおよび開発者向け実践資料。</p>
+
+</body>
+</html>
